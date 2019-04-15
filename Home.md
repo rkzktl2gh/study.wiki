@@ -15,3 +15,7 @@
   * 용어2-1
 # 문서 링크
 [Test] (http://github.com/sinbba77/study)
+
+[미생성 문서1] (http://github.com/sinbba77/study/wiki/미생성)
+
+[[미생성 문서2]]
